@@ -1,0 +1,1 @@
+What needs to do in order to start working in this project
