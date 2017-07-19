@@ -1,3 +1,3 @@
 Welcome to the shop-cart wiki!
 # Table of contents
-* [Developer onboarding](#Developer-onboarding)
+* [Developer onboarding](https://github.com/AtulDwivedi/shop-cart/wiki/Developer-onboarding)
