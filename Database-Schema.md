@@ -1,7 +1,7 @@
 # Tables
 This section provides low level information of the application tables and their's relationship. In order to avoid any conflict with predefined keywords or similar tables we use table prefix as **SK_**. Hence all tables listed below will be prefixed with SK_ while creation and accessed accordingly.
 
-## CUSTOMER   
+## SK_CUSTOMER   
 |COLUMN NAME | DATA TYPE | NULLABLE | KEY |
 |:-----------|:----------|:---------|:----|
 |CUSTOMER_ID|VARCHAR2 (20)|NO|PK|
